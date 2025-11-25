@@ -1,0 +1,39 @@
+body{
+    background-color: #f0f2f5;
+    text-align: center;
+    font-family: Arial sans-serif;
+}
+
+
+
+img{
+    width: 170px; /* Genişlik */
+    height: 170px; /* Yükseklik */
+    object-fit:cover; /* Resmin sündürülmesini(ezilmesini) engeller. */
+    border-radius: 50%; /* Resmi tam daire yapar. */
+    margin-top: 20px; /* Resmi yukarıdan 20 piksel aşağı iter */
+}
+
+.buton{
+    background-color:aliceblue; /* Butonun arka rengi */
+    padding: 10px 20px; /* Yazı ile çerçeve arasına boşluk bırakır. */
+    border: 2px solid #7090b5; /* kenar kalınlığı ve rengi */
+    text-decoration: none; /* linkin altındaki çizgiyi kaldırır.  */
+    border-radius: 5px; /* Köşeleri hafif yuvarlar. */
+    
+}
+.kart {
+  /* 1 piksel kalınlığında, düz çizgi (solid), açık gri renk */
+  border: 1px solid #e1e4e8; 
+  background-color: #e1e4e9;
+  border-radius: 20px;
+  box-shadow: 0px 4px 10p #ebeced;
+  margin: 100px auto;
+  width: 400px;
+  height:450px;
+}
+
+/* Kartın içindeki paragrafa (.kart p) özel ayar */
+.kart p {
+    margin-bottom: 25px; /* Yazının altına 25 piksel boşluk bırakır */
+}
